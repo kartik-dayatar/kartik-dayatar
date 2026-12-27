@@ -1,1 +1,1 @@
-[![GitHubCard](https://githubcard.com/kartik-dayatar.svg)](https://githubcard.com/kartik-dayatar/card?utm_source=github&utm_medium=readme)
+[![GitHubCard](https://githubcard.com/kartik-dayatar.svg?template=profile-instrument-identity)](https://githubcard.com/kartik-dayatar/card?utm_source=github&utm_medium=readme&template=profile-instrument-identity)
